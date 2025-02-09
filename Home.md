@@ -28,6 +28,10 @@ In export menu you will be able:
 - Enable Auto Width
 - Pick same hair strands for LODs if required.
 - Change Width Settings
+- Invert roots
+
+### Invert roots
+This flag was added in case if you making hair strands not from scratch. This will be helpful if your roots got inverted.
 
 ### Random UV Map
 This flag was added in case if you creating new hair strands and it doesnt have UV map, use it if you aren't familiar with geometry nodes.
