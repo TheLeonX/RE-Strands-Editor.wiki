@@ -5,7 +5,7 @@ Important file types:
 - .mesh - Stores the model and armature. Used as Surface Mesh for hair strands
 - .mdf2 - (Material Definition File) Contains materials that the hair strands file uses.
 - .strands - Stores the hair strands.
-- .sbd - Contains rigging and UV map data.
+- .sbd - Strand Binding Data.
 
 # Importing Hair Strands in blender
 When you import hair strands, you should load Surface/Scalp mesh for it which is stored in same folder where you found hair strands. In case of beard, it might be just face mesh itself.
